@@ -72,7 +72,7 @@ services:
 
   redis:
     <<: *hardened
-    image: redis:8.8.3-alpine@sha256:0b2b77d3ea5078274795e3177cdbdada8b96316684a38911d528534ed679b5ec
+    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     user: redis
     command: ["redis-server", "--aclfile", "/run/secrets/redis_acl", "--appendonly", "yes", "--dir", "/data"]
     secrets: [redis_acl]
